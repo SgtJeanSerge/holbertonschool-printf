@@ -22,5 +22,6 @@ int (*get_print_func(char c))(va_list);
 int print_char(va_list arg);
 int print_percent(va_list arg);
 int print_str(va_list arg);
+int print_int(va_list arg);
 
 #endif
