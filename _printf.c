@@ -19,8 +19,11 @@ int _printf(const char *format, ...)
 	if (format == NULL)
 		return (-1);
 	va_start(param, format);
+
+	/* Loop on format to check each character */
 	while (format[i] != '\0')
 	{
+		/* Treat the potential specifier after '%' */
 		if (format[i] == '%')
 		{
 			if (format[i + 1] == '\0')

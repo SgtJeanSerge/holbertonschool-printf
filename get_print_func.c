@@ -19,6 +19,7 @@ int (*get_print_func(char c))(va_list)
 	};
 	unsigned int i = 0;
 
+	/* Return the adresse of the function related to the specifier */
 	while (arr[i].inputchar != '\0')
 	{
 		if (arr[i].inputchar == c)
