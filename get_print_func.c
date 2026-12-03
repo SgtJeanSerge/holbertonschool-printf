@@ -9,12 +9,13 @@
  */
 int (*get_print_func(char c))(va_list)
 {
-	specifier_t arr[6] = {
+	specifier_t arr[7] = {
 		{'c', print_char},
 		{'s', print_str},
 		{'%', print_percent},
 		{'d', print_int},
 		{'i', print_int},
+		{'o', print_octal},
 		{'\0', NULL},
 	};
 	unsigned int i = 0;
