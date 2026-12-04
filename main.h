@@ -24,5 +24,8 @@ int print_percent(va_list arg);
 int print_str(va_list arg);
 int print_int(va_list arg);
 int print_octal(va_list arg);
+int convert_nbr(unsigned int n, char *table);
+int print_hex(va_list arg);
+int print_HEX(va_list arg);
 
 #endif
